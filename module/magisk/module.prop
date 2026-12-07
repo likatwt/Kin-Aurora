@@ -1,0 +1,8 @@
+id=Kin
+name=Kin · Aurora（天玑调优分支）
+versionCode=261205
+version=261205-aurora
+author=Ktwo
+description=Kin Aurora 分支 · 天玑9300+ 深度调优 / 低功耗高稳帧 / 免授权直通
+banner=Kin.png
+updateJson=https://ktwo.top:8443/update.json
